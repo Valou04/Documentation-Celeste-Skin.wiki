@@ -1,31 +1,46 @@
+## Fichier ZIP Skin
+
 - [Composition du dossier du skin](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Composition-du-dossier-du-skin)  
-
-   - [Everest.yaml](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Everest.yaml)  
-
-   - [SkinModHelperConfig.yaml](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/SkinModHelperConfig.yaml)  
 
    - [Dossier « Dialog »](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Dialog-»)  
 
    - [Dossier « Graphics »](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Graphics-») 
+
+   - [Everest.yaml](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Everest.yaml)  
+
+   - [SkinModHelperConfig.yaml](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/SkinModHelperConfig.yaml)  
  
       - [Dossier « Atlases »](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Atlases-»)  
-
-      - [Dossier « Portraits »](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Portraits-»)  
 
          - [Dossier « Gameplay »](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Gameplay-»)  
 
             - [Dossier « characters »](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-characters-»)  
 
-                - [Configuration skin](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Configuration-skin)  
+               - [Configuration skin](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Configuration-skin)  
 
-                - [Colorgrading](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Colorgrading)  
+         - [Dossier « Portraits »](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Portraits-»)  
 
-                - [Position Frames Animations](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Position-Frames-Animations)  
 
-                - [Paramètres de Skin Mod Helper Plus](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Paramètres-de-Skin-Mod-Helper-Plus)  
+<br> 
 
-                - [« Advanced Options »](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/«-Advanced-Options-»)  
+## Détails
 
-                - [Celeste NET](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Celeste-NET)  
+- [Colorgrading](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Colorgrading)  
 
-                - [Recommandations Logiciels](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Recommandations-Logiciels) 
+- [Position Frames Animations](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Position-Frames-Animations) 
+
+<br>  
+
+## Paramètres de SMH+
+
+- [Paramètres de Skin Mod Helper Plus](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Paramètres-de-Skin-Mod-Helper-Plus)  
+
+- [« Advanced Options »](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/«-Advanced-Options-»)
+
+<br> 
+
+## Bonus  
+
+- [Celeste NET](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Celeste-NET)  
+
+- [Recommandations Logiciels](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Recommandations-Logiciels) 
