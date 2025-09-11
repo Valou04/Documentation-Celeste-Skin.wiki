@@ -90,8 +90,6 @@ Now, the « SkinConfig » folder
 
 It contains two files :
 
-<br>
-
 ### CharacterConfig
 
 ![Image Example](readme_assets/Image46.png)
