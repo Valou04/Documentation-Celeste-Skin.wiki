@@ -4,8 +4,6 @@ Maintenant, le dossier « SkinConfig »
 
 Il contient deux fichiers :  
 
-<br>
-
 ### CharacterConfig
 
 ![Image Example](readme_assets/Image46.png)
