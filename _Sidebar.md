@@ -16,7 +16,7 @@
 
             - [Dossier « characters » / « characters » folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-characters-»)  
 
-               - [Configuration skin / Skin configuration](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Configuration-skin)  
+               - [Configuration skin / Skin configuration](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Configuration-skin-‐-Skin-configuration)  
 
        - [Dossier « Portraits » / « Portraits » folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Portraits-»)  
 
