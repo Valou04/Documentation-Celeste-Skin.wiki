@@ -1,4 +1,4 @@
-## Composition du dossier du skin
+<br>
 
 ![Image Example](readme_assets/Image1.png)
 
