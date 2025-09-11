@@ -77,3 +77,93 @@ Ces deux lignes sont là si vous souhaitez activer des animations customisées q
 - **Length** : Modifie la longueur des cheveux de votre skin en fonction de votre nombre de dashs.  
 
 ---
+
+<br>
+
+---
+
+<br>
+
+![Image Example](readme_assets/Image45.png)
+
+Now, the « SkinConfig » folder 
+
+It contains two files :
+
+<br>
+
+### CharacterConfig
+
+![Image Example](readme_assets/Image46.png)
+
+- **SilhouetteMode**: The sprite will be tinted with the hair color if set to ‘true’ (this is why the skin playback sprites are white).
+- **LowStaminaFlashColor**: Specifies the colour that will flash when the player's stamina is low/exhausted.
+- **LowStaminaFlashHair**: Indicates low stamina, which will colour the hair in addition to the sprite.
+- **DeathParticleColour**: Specifies the colour of the skin's particles when it dies.
+
+<br>
+
+![Image Example](readme_assets/Image47.png)
+
+- **IdleColdOptions** : Represents the probability that animation ‘idle’ A, B, or C will play when Core's ‘cold’ mode is on the map (chapter 8) or when there is no mode:   
+  -    3 out of 9 chances of getting animation ‘idleA ‘
+  -    5 out of 9 chances of having the ‘idleB’ animation
+  -    1 out of 9 chances of having the ‘idleC’ animation
+ 
+
+#### Chapter 8 ‘Cold’ Mode :
+
+![Image Example](readme_assets/Image48.jpg)
+
+<br>
+
+![Image Example](readme_assets/Image49.png)
+
+These two lines are there if you wish to enable custom animations that you can delete (information on Sprites.xml in the ‘Graphics’ folder) :
+![Image Example](readme_assets/Image50.png)
+
+<br>
+
+![Image Example](readme_assets/Image51.png)
+
+- **IdleWarmOptions**: Represents the probability that animation ‘idle’ A, B, or C will play when Core's ‘warm’ mode is active on the map (chapter 8):
+  - 3 out of 9 chances of having the ‘idleA’ animation
+  - 5 out of 9 chances of having the ‘idleB’ animation
+  - 1 out of 9 chances of having the ‘idleC’ animation
+
+ 
+#### Chapter 8 ‘Warm’ Mode :
+
+![Image Example](readme_assets/Image52.png)
+
+<br>
+
+![Image Example](readme_assets/Image53.png)
+
+- **IdleAnimationChance**: Represents the probability that animations ‘idleA’, ‘idleB’, 'idleC' will be played at the end of the ‘idle’ animation.
+
+<br>
+
+### HairConfig
+
+![Image Example](readme_assets/Image54.png)
+
+<br>
+
+![Image Example](readme_assets/Image55.png)
+
+<br>
+
+![Image Example](readme_assets/Image56.png)
+
+- **HairFlash**: Activates the white flash that appears when your dash count changes.
+- **HairFloatingDashCount**: Specifies the number of dashes at which the skin's hair floats (such as when Madeline has two dashes).
+- **OutlineColor**: Specifies the colour of the hair outline, not the sprite.
+- **BangsOffset**: Allows you to change the position of the ‘bangs’ sprite (to be done if it exceeds the size of 10x10).
+- **HairOffset**: Allows you to change the position of the skin's hair (to be done if it exceeds the size of 10x10).
+- **Dashes**: Represents the number of dashes on the skin (‘-1’ for feather, ‘0’ for no dashes, etc.).
+- **Color**: Changes the colour of your skin's hair and dash (visual trail) by acting as a filter (in HEX code) based on your number of dashes.
+- **Scale**: Changes the size of your skin's hair (from start to finish) based on your number of dashes.
+- **Length**: Changes the length of your skin's hair based on your number of dashes.	 
+
+---
