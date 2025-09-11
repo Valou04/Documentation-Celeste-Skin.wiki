@@ -22,3 +22,39 @@ Votre « Nickname » et le nom de votre personnage feront partie de vos dossiers
 Pour mieux vous expliquer « Valou/Val_fox / » se traduit par « YourName/YourCharacter/ » et sert à éviter les conflits avec d'autres sprites du même nom mais également cela correspond au système de nommage standard utilisé par la communauté Celeste pour l’architecture des mods.
 
 ![Image Example](readme_assets/Image4.png)
+
+<br>
+
+---
+
+<br>
+
+![Image Example](readme_assets/Image1.png)
+
+Your skin should be a zip file containing these folders and files:
+
+To obtain this well-organized ZIP file, I recommend visiting this GitHub (Made by Kuksa), which will prepare a ZIP file for you with everything you need for your skin (some animations may be missing if you are making a skin with or without a backpack, so make sure you have everything you need !): 
+
+
+🔗 [Celeste Skinmod Template](https://kuksattu.github.io/celeste/skinmod-template)
+
+![Image Example](readme_assets/Image68.png)
+
+<br>
+
+![Image Example](readme_assets/Image3.png)
+
+On this GitHub, you will find a selection of four types of skins :
+
+- `No-backpack only` : which will create a ZIP file with Madeline's sprite without the backpack.
+- `Backpack only` : which will create a ZIP file of the sprites with backpack.
+- `Both` : which will create a ZIP file of the sprites with and without backpacks (which will be separate).
+
+Your nickname and character name will be included in your skin folders. 
+You will often see them between certain folders (in the example below, Valou/Val_fox/). To explain further, ‘Valou/Val_fox/’ translates to ‘YourName/YourCharacter/’ and is used to avoid conflicts with other sprites of the same name, but it also corresponds to the standard naming system used by the Celeste community for mod architecture.
+
+![Image Example](readme_assets/Image4.png)
+
+First, we will look at the files 'everest.yaml' and 'SkinModHelperConfig.yaml' :
+
+---
