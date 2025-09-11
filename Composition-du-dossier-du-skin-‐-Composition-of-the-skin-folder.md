@@ -23,6 +23,8 @@ Pour mieux vous expliquer « Valou/Val_fox / » se traduit par « YourName/YourC
 
 ![Image Example](readme_assets/Image4.png)
 
+---
+
 <br>
 
 ---
