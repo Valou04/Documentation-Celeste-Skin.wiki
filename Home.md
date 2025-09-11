@@ -10,7 +10,7 @@ If you do not know what to do or where to start, we will try to answer your ques
 
 ## SOMMAIRE / SUMMARY
 
-- [Composition du dossier du skin / Composition of the skin folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Composition-du-dossier-du-skin)  
+- [Composition du dossier du skin / Composition of the skin folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Composition-du-dossier-du-skin-‐-Composition-of-the-skin-folder)  
 - [Everest.yaml](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Everest.yaml)  
 - [SkinModHelperConfig.yaml](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/SkinModHelperConfig.yaml)  
 - [Dossier « Dialog » / « Dialog » folder  ](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Dialog-»)  
