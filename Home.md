@@ -6,7 +6,7 @@ Si vous ne savez pas quoi faire ou par où commencer, alors nous essayerons de r
 ## SOMMAIRE
 
 - [Composition du dossier du skin](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Composition-du-dossier-du-skin)  
-- Everest.yaml  
+- [Everest.yaml](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Everest.yaml)  
 - SkinModHelperConfig.yaml  
 - Dossier « Dialog »  
 - Dossier « Graphics »  
