@@ -1,5 +1,3 @@
-<br>
-
 ![Image Example](readme_assets/Image1.png)
 
 Votre skin doit être un fichier zip contenant ces dossiers et fichiers :
