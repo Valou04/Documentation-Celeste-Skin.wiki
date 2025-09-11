@@ -55,6 +55,4 @@ You will often see them between certain folders (in the example below, Valou/Val
 
 ![Image Example](readme_assets/Image4.png)
 
-First, we will look at the files 'everest.yaml' and 'SkinModHelperConfig.yaml' :
-
 ---
