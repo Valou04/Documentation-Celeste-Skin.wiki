@@ -1,6 +1,6 @@
-## Fichier ZIP Skin
+## Fichier ZIP Skin / ZIP Skin File
 
-- [Composition du dossier du skin](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Composition-du-dossier-du-skin)  
+- [Composition du dossier du skin / Composition of the skin folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Composition-du-dossier-du-skin)  
 
    - [Dossier « Dialog »](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Dialog-»)  
 
