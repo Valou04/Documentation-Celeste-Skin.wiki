@@ -29,3 +29,41 @@ Les couleurs de la palette de base (colorgrading vide, sans modification) que vo
 ⚠️ **Attention : Certaines animations de helpers/mods et vanilla peuvent ne pas prendre en compte le colorgrading, vous devrez donc appliquer la couleur de votre dash directement sur le sprite.**
 
 ---
+
+<br>
+
+---
+
+<br>
+
+![Image Example](readme_assets/Image57.png)
+
+The colorgrading is a very important step in creating your skin.
+
+![Image Example](readme_assets/Image58.png)
+
+The colorgrading is a colour palette that will replace the colours on your skin with the modified colours.
+
+👉 Example :  
+
+**Colorgrading empty, unchanged**  
+![Image Example](readme_assets/Image59.png)
+
+**Colorgrading with modification**  
+![Image Example](readme_assets/Image60.png)
+
+**Sprite in your ZIP file**  
+![Image Example](readme_assets/Image61.png)
+
+**Sprite in the game**  
+![Image Example](readme_assets/Image62.png)
+
+The colorgrading is simply a palette on which you place the colours you want to see instead of other colours on your skin (and this applies to each dash).
+
+The colours in the basic palette (empty colorgrading, without modification) that you put on your skin will therefore be replaced in the game by the new colours you have placed on the palette (colorgrading with modification).
+
+*Don't forget to use the correct name for your colorgrading file ! (‘dash1’ for when your skin only has one dash, etc. See the screenshot of the folder above).*
+
+⚠️ **Please note: Some helper/mod and vanilla animations may not take colorgrading into account, so you will need to apply the colour of your dash directly to the sprite.**
+
+---
