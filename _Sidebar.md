@@ -44,3 +44,6 @@
 - [Celeste NET](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Celeste-NET)  
 
 - [Recommandations Logiciels](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Recommandations-Logiciels) 
+
+<br>
+
