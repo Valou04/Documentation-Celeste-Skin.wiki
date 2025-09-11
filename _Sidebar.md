@@ -18,7 +18,7 @@
 
                - [Configuration skin](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Configuration-skin)  
 
-         - [Dossier « Portraits »](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Portraits-»)  
+       - [Dossier « Portraits »](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Portraits-»)  
 
 
 <br> 
