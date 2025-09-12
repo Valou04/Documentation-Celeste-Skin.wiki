@@ -12,7 +12,7 @@
  
       - [Dossier « Atlases » / « Atlases » folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Atlases-»-‐-«-Atlases-»-Folder)  
 
-         - [Dossier « Gameplay » / « Gameplay » folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Gameplay-»)  
+         - [Dossier « Gameplay » / « Gameplay » folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Gameplay-»-‐-«-Gameplay-»-Folder)  
 
             - [Dossier « characters » / « characters » folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-characters-»-‐-«-characters-»-Folder)  
 
