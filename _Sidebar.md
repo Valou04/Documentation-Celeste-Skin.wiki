@@ -33,7 +33,7 @@
 
 ## Paramètres de SMH+ / SMH+ Settings
 
-- [Paramètres de Skin Mod Helper Plus / Skin Mod Helper Plus Settings](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Paramètres-de-Skin-Mod-Helper-Plus)  
+- [Paramètres de Skin Mod Helper Plus / Skin Mod Helper Plus Settings](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Paramètres-de-Skin-Mod-Helper-Plus-‐-Skin-Mod-Helper-Plus-Settings)  
 
 - [« Advanced Options »](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/«-Advanced-Options-»)
 
