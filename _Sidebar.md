@@ -2,7 +2,7 @@
 
 - [Composition du dossier du skin / Composition of the skin folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Composition-du-dossier-du-skin-‐-Composition-of-the-skin-folder)  
 
-   - [Dossier « Dialog » / « Dialog » folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Dialog-»)  
+   - [Dossier « Dialog » / « Dialog » folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Dialog-»-‐-«-Dialog-»-folder)  
 
    - [Dossier « Graphics » / « Graphics » folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Graphics-») 
 
