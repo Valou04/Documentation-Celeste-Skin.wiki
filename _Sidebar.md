@@ -4,7 +4,7 @@
 
    - [Dossier « Dialog » / « Dialog » folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Dialog-»-‐-«-Dialog-»-folder)  
 
-   - [Dossier « Graphics » / « Graphics » folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Graphics-») 
+   - [Dossier « Graphics » / « Graphics » folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Graphics-»--‐--«-Graphics-»-Folder) 
 
    - [Everest.yaml](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Everest.yaml)  
 
