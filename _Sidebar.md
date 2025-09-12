@@ -10,7 +10,7 @@
 
    - [SkinModHelperConfig.yaml](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/SkinModHelperConfig.yaml)  
  
-      - [Dossier « Atlases » / « Atlases » folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Atlases-»)  
+      - [Dossier « Atlases » / « Atlases » folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Atlases-»-‐-«-Atlases-»-Folder)  
 
          - [Dossier « Gameplay » / « Gameplay » folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Gameplay-»)  
 
