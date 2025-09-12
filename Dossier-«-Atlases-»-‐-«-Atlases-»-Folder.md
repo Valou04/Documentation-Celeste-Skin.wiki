@@ -20,6 +20,4 @@ In the ‘Atlases’ folder, there are two folders :
 - the ‘Gameplay’ folder, where all your skin's sprites will be located
 - and the ‘Portraits’ folder, where your skin's portrait images will be located (you are not required to have portraits for your skin). 
 
-Let's quickly go over the ‘Portraits’ folder:
-
 ---
