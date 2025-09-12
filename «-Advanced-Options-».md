@@ -3,3 +3,15 @@ Ces paramètres ci-dessous sont pour savoir si vous souhaitez utiliser des anima
 ![Image Example](readme_assets/Image67.png) 
 
 ---
+
+<br>
+
+---
+
+<br>
+
+The settings below are for choosing whether you want to use specific animations or the default ones (those in your skin folders).
+
+![Image Example](readme_assets/Image67.png) 
+
+---
