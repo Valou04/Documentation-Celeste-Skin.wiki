@@ -14,7 +14,7 @@ If you do not know what to do or where to start, we will try to answer your ques
 - [Everest.yaml](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Everest.yaml)  
 - [SkinModHelperConfig.yaml](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/SkinModHelperConfig.yaml)  
 - [Dossier « Dialog » / « Dialog » folder  ](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Dialog-»-‐-«-Dialog-»-folder)  
-- [Dossier « Graphics » / « Graphics » folder ](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Graphics-»)  
+- [Dossier « Graphics » / « Graphics » folder ](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Graphics-»--‐--«-Graphics-»-Folder)  
 - [Dossier « Atlases » / « Atlases » folder  ](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Atlases-»-‐-«-Atlases-»-Folder)  
 - [Dossier « Portraits » / « Portraits » folder ](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Portraits-»)  
 - [Dossier « Gameplay » / « Gameplay » folder  ](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Gameplay-»-‐-«-Gameplay-»-Folder)  
