@@ -99,6 +99,7 @@ Sprite (idle)
 ![Image Example](readme_assets/Image44.png)
 
 On Celeste, Madeline's hair is separate from her body. If you want to modify the hair base, then modify the ‘bang’ file, or you can directly place the hair on the skin's base body (some skins have the hair directly on the sprite, leave them as they are). 
+
 ⚠️ **But be careful, if you place the hair directly on the sprite, it will not react to wind and directional movements.** 
 
 ---
