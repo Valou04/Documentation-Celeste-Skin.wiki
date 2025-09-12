@@ -17,7 +17,7 @@ If you do not know what to do or where to start, we will try to answer your ques
 - [Dossier « Graphics » / « Graphics » folder ](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Graphics-»)  
 - [Dossier « Atlases » / « Atlases » folder  ](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Atlases-»-‐-«-Atlases-»-Folder)  
 - [Dossier « Portraits » / « Portraits » folder ](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Portraits-»)  
-- [Dossier « Gameplay » / « Gameplay » folder  ](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Gameplay-»)  
+- [Dossier « Gameplay » / « Gameplay » folder  ](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Gameplay-»-‐-«-Gameplay-»-Folder)  
 - [Dossier « characters » / « characters » folder ](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-characters-»-‐-«-characters-»-Folder)  
 - [Configuration skin / Skin configuration](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Configuration-skin-‐-Skin-configuration)  
 - [Colorgrading](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Colorgrading)  
