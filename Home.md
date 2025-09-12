@@ -1,9 +1,11 @@
 Cette documentation concerne la création et comment organiser votre skin sur Celeste.  
+
 Si vous ne savez pas quoi faire ou par où commencer, alors nous essayerons de répondre à votre/vos question(s) ici.
 
 <br>
 
 This documentation concerns the creation and organization of your skin on Celeste. 
+
 If you do not know what to do or where to start, we will try to answer your question(s) here.
 
 ---
