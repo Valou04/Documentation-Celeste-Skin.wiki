@@ -14,7 +14,7 @@
 
          - [Dossier « Gameplay » / « Gameplay » folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-Gameplay-»)  
 
-            - [Dossier « characters » / « characters » folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-characters-»)  
+            - [Dossier « characters » / « characters » folder](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Dossier-«-characters-»-‐-«-characters-»-Folder)  
 
                - [Configuration skin / Skin configuration](https://github.com/Valou04/Documentation-Celeste-Skin/wiki/Configuration-skin-‐-Skin-configuration)  
 
