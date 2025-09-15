@@ -6,7 +6,7 @@ Le colorgrading est une étape très importante dans la confection de votre skin
 
 Le colorgrading est une palette de couleurs qui va remplacer les couleurs qui seront sur votre skin par les couleurs modifiées (vous pourrez trouver les images ci-dessus dans les dossier du jeu Celeste) :
 
-![Image Example](readme_assets/Image69.jpeg)
+![Image Example](readme_assets/Image69.png)
 
 Vous aurez juste à reprendre l’image s’appelant « none », représentant le colorgrading vide, sans modifications et à l’utiliser pour votre skin.
 
